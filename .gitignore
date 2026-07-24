@@ -1,0 +1,152 @@
+# ── Ansible ───────────────────────────────────────────────────────────────────
+*.retry
+.ansible/
+facts_cache/
+
+# Variables locales
+group_vars/all/local.yml
+
+# Modèle public
+!group_vars/all/local.yml.example
+
+
+# ── Proxmox / inventaire dynamique ────────────────────────────────────────────
+inventory/proxmox.env
+
+# Modèle public
+!inventory/proxmox.env.example
+
+
+# ── Vault / secrets ───────────────────────────────────────────────────────────
+.vault_pass
+vault_pass
+
+vault.yml
+vault.yaml
+
+*.vault
+*.secret
+*.secrets
+
+secrets.yml
+secrets.yaml
+
+credentials.yml
+credentials.yaml
+
+.env
+.env.*
+!.env.example
+
+
+# ── SSH / clés privées ────────────────────────────────────────────────────────
+*.key
+*_key.pem
+
+id_rsa
+id_ed25519
+
+*.p12
+*.pfx
+*.pkcs12
+
+
+# ── Kubernetes ────────────────────────────────────────────────────────────────
+.kube/
+
+kubeconfig
+*.kubeconfig
+
+admin.conf
+kubelet.conf
+bootstrap-kubelet.conf
+
+# Tokens / fichiers générés localement
+join-command
+join-command.txt
+kubeadm-token
+kubeadm-token.txt
+
+
+# ── Terraform éventuel ────────────────────────────────────────────────────────
+.terraform/
+.terraform.tfstate.lock.info
+
+*.tfstate
+*.tfstate.*
+*.tfplan
+
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
+
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+crash.log
+crash.*.log
+
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+
+.venv/
+venv/
+env/
+
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+
+# ── macOS ─────────────────────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+
+
+# ── Windows ───────────────────────────────────────────────────────────────────
+Thumbs.db
+desktop.ini
+
+
+# ── IDE / éditeurs ────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+
+*.swp
+*.swo
+*.swn
+
+*~
+*.bak
+
+
+# ── Logs / temporaires ────────────────────────────────────────────────────────
+*.log
+*.tmp
+*.temp
+
+tmp/
+temp/
+logs/
+
+
+# ── Archives locales ──────────────────────────────────────────────────────────
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+
+
+# ── Sauvegardes ───────────────────────────────────────────────────────────────
+*.old
+*.orig
+*.backup
+*.bkp
